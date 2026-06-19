@@ -1,0 +1,19 @@
+{
+  "companyName": "Goto Property Management",
+  "email": "info@gotopropertymgmt.com",
+  "phone": "",
+  "phoneEnabled": false,
+  "serviceArea": "Dallas-Fort Worth, Texas",
+  "address": "",
+  "mapUrl": "",
+  "ownerPortalUrl": "#",
+  "tenantPortalUrl": "#",
+  "vendorPortalUrl": "#",
+  "teamLoginUrl": "#",
+  "portalButtonsEnabled": true,
+  "socialLinks": {
+    "facebook": "",
+    "instagram": "",
+    "linkedin": ""
+  }
+}
