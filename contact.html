@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Goto Property Management</title>
+  <meta name="description" content="Contact Goto Property Management for leasing, rental, owner, tenant, or vendor inquiries in Dallas-Fort Worth, Texas." />
+
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=11" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <div class="utility-contact" aria-label="Contact information">
+          <span class="utility-phone" data-setting-text="phone">Phone coming soon</span>
+          <a href="mailto:info@gotopropertymgmt.com" data-setting-link="email">info@gotopropertymgmt.com</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Goto Property Management - Home">
+        <img class="brand-logo" src="logo.png" alt="Goto Property Management LLC logo" width="846" height="707" />
+        <span class="brand-name">Goto Property Management</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-menu" id="navMenu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="available-rentals.html">Available Rentals</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+          <li class="login-menu" data-login-menu>
+            <button class="login-toggle" type="button" aria-expanded="false" aria-haspopup="true" aria-controls="loginDropdown">
+              Login <span class="login-caret" aria-hidden="true"></span>
+            </button>
+            <div class="login-dropdown" id="loginDropdown" aria-label="Portal login options">
+              <a href="#" data-settings-link="ownerPortalUrl">Owner Portal</a>
+              <a href="#" data-settings-link="tenantPortalUrl">Tenant Portal</a>
+              <a href="#" data-settings-link="vendorPortalUrl">Vendor Portal</a>
+            </div>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-inner reveal">
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+        <span class="eyebrow">Contact</span>
+        <h1 class="page-title">Contact Goto Property Management</h1>
+        <p class="lead">Send a leasing, rental, owner, tenant, vendor, or general inquiry. We will respond through the contact information you provide.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-layout">
+        <div class="reveal">
+          <span class="eyebrow">Get in Touch</span>
+          <h2 class="page-title">How can we help?</h2>
+          <p class="lead">
+            Use this form for leasing questions, rental availability, owner inquiries, tenant portal questions, vendor inquiries, or general contact.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-detail" data-setting-row="email">
+              <strong>Email</strong>
+              <a href="mailto:info@gotopropertymgmt.com" data-setting-link="email">info@gotopropertymgmt.com</a>
+            </div>
+            <div class="contact-detail" data-setting-row="phone">
+              <strong>Phone</strong>
+              <span data-setting-text="phone">Phone coming soon</span>
+            </div>
+            <div class="contact-detail" data-setting-row="address">
+              <strong>Address</strong>
+              <a href="#" data-setting-link="mapUrl" data-setting-text="address">Address available on request</a>
+            </div>
+            <div class="contact-detail" data-setting-row="serviceArea">
+              <strong>Service Area</strong>
+              <p data-setting-text="serviceArea">Dallas-Fort Worth, Texas</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-wrap reveal">
+          <form id="contactForm" class="form" data-validate-form data-setting-form-action="email"
+                action="https://formsubmit.co/info@gotopropertymgmt.com"
+                method="POST" novalidate>
+            <input type="hidden" name="_subject" value="New Website Inquiry - Goto Property Management">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_template" value="table">
+            <input type="hidden" name="_next" value="https://gotopropertymgmt.com/thank-you.html">
+            <input type="text" name="_honey" style="display:none">
+
+            <div class="field">
+              <label for="fullName">Full Name <span class="req">*</span></label>
+              <input type="text" id="fullName" name="fullName" autocomplete="name" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address <span class="req">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required />
+            </div>
+
+            <div class="field">
+              <label for="phone">Phone Number <span class="optional">(optional)</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" />
+            </div>
+
+            <div class="field">
+              <label for="role">I Am A <span class="req">*</span></label>
+              <select id="role" name="role" required>
+                <option value="" disabled selected>Select one...</option>
+                <option value="Property Owner">Property Owner</option>
+                <option value="Prospective Tenant">Prospective Tenant</option>
+                <option value="Current Tenant">Current Tenant</option>
+                <option value="Vendor">Vendor</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="inquiryType">Inquiry Type <span class="req">*</span></label>
+              <select id="inquiryType" name="inquiryType" required>
+                <option value="" disabled selected>Select one...</option>
+                <option value="Leasing">Leasing</option>
+                <option value="Available Rental">Available Rental</option>
+                <option value="Owner Portal">Owner Portal</option>
+                <option value="Tenant Portal">Tenant Portal</option>
+                <option value="Vendor Inquiry">Vendor Inquiry</option>
+                <option value="General Question">General Question</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="5" required placeholder="Tell us how we can help."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">Send Inquiry</button>
+
+            <p class="form-fineprint">
+              By submitting, you agree to be contacted about your inquiry. Do not include payment information or account credentials in this form.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo" src="logo.png" alt="Goto Property Management LLC logo" width="846" height="707" />
+        <p>Leasing-focused property support for the Dallas-Fort Worth, Texas area.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Company navigation">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav" aria-label="Resource navigation">
+        <h4>Resources</h4>
+        <ul>
+          <li><a href="available-rentals.html">Available Rentals</a></li>
+          <li><a href="privacy-policy.html">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms &amp; Conditions</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav footer-portals" aria-label="Portal navigation">
+        <h4>Portals</h4>
+        <ul>
+          <li><a href="#" data-settings-link="ownerPortalUrl">Owner Portal</a></li>
+          <li><a href="#" data-settings-link="tenantPortalUrl">Tenant Portal</a></li>
+          <li><a href="#" data-settings-link="vendorPortalUrl">Vendor Portal</a></li>
+          <li><a class="internal-link" href="#" data-settings-link="teamLoginUrl">Team Login</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav footer-service-areas" aria-label="Future service area navigation">
+        <h4>Service Areas</h4>
+        <ul>
+          <li><a class="service-area-placeholder" href="#" aria-disabled="true">McKinney</a></li>
+          <li><a class="service-area-placeholder" href="#" aria-disabled="true">Frisco</a></li>
+          <li><a class="service-area-placeholder" href="#" aria-disabled="true">Plano</a></li>
+          <li><a class="service-area-placeholder" href="#" aria-disabled="true">Allen</a></li>
+          <li><a class="service-area-placeholder" href="#" aria-disabled="true">Prosper</a></li>
+          <li><a class="service-area-placeholder" href="#" aria-disabled="true">Celina</a></li>
+          <li><a class="service-area-placeholder" href="#" aria-disabled="true">Melissa</a></li>
+          <li><a class="service-area-placeholder" href="#" aria-disabled="true">Anna</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <ul class="footer-contact-list">
+          <li data-setting-row="email"><a href="mailto:info@gotopropertymgmt.com" data-setting-link="email">info@gotopropertymgmt.com</a></li>
+          <li data-setting-row="phone"><span data-setting-text="phone">Phone coming soon</span></li>
+          <li data-setting-row="address"><a href="#" data-setting-link="mapUrl" data-setting-text="address">Address available on request</a></li>
+        </ul>
+        <p class="footer-service-area" data-setting-text="serviceArea" data-setting-prefix="Service area: ">Service area: Dallas-Fort Worth, Texas</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 Goto Property Management. All Rights Reserved.</p>
+      <div class="footer-legal">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="settings.js?v=4"></script>
+  <script src="script.js?v=7"></script>
+</body>
+</html>
